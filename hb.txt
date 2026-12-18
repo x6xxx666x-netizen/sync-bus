@@ -18,3 +18,6 @@
 06:18:53 pool line job {"method":"job","params":{"blob":"1010cda093d9066caf0ac7ab19
 06:18:54 postDown FAIL 403
 06:19:07 postDown FAIL 403
+06:19:08 pool line job {"method":"job","params":{"blob":"1010dba093d906be3ff8dc2dee
+06:19:08 postDown FAIL 403
+06:19:10 postDown FAIL 403
