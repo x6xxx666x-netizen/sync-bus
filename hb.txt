@@ -1,1 +1,7 @@
 06:16:30 relay start gulf.moneroocean.stream:10001
+06:16:31 pool connected
+06:16:31 baseline up 471
+06:16:31 baseline up2 466
+06:16:31 baseline up3 466
+06:16:31 baseline up4 467
+06:16:32 dispatched 458746159
