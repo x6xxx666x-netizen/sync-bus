@@ -12,3 +12,4 @@
 06:39:12 down ok n=1
 06:39:24 down ok n=1
 06:39:34 down ok n=1
+06:39:36 down ok n=3
