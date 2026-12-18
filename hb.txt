@@ -1,4 +1,3 @@
-06:18:19 pool connected
 06:18:19 login sent
 06:18:19 pool line id 1 {"jsonrpc":"2.0","id":1,"error":null,"result":{"id":"9201886
 06:18:19 baseline up 479
@@ -38,3 +37,4 @@
 06:19:43 postDown FAIL 403
 06:19:47 postDown FAIL 403
 06:19:49 pool line id 999999 {"jsonrpc":"2.0","id":999999,"error":null,"result":{"status"
+06:19:51 postDown FAIL 403
