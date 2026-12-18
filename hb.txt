@@ -1,3 +1,4 @@
 06:38:33 relay start
 06:38:33 pool connected
 06:38:34 down ok n=1
+06:38:36 down ok n=1
