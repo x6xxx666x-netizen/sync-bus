@@ -16,3 +16,5 @@
 06:39:38 down ok n=2
 06:39:42 down ok n=1
 06:39:55 pool closed
+06:39:57 pool connected
+06:39:57 pool closed
