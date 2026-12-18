@@ -1,6 +1,3 @@
-06:41:03 pool connected
-06:41:03 pool closed
-06:41:05 pool connected
 06:41:05 pool closed
 06:41:07 pool connected
 06:41:07 pool closed
@@ -28,3 +25,6 @@
 06:41:29 pool closed
 06:41:31 pool connected
 06:41:31 pool closed
+06:41:33 pool connected
+06:41:33 pool error read ECONNRESET
+06:41:33 pool closed
