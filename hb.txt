@@ -15,3 +15,5 @@
 06:18:48 pool line job {"method":"job","params":{"blob":"1010c8a093d9066caf0ac7ab19
 06:18:49 postDown FAIL 403
 06:18:49 pool line id 999999 {"jsonrpc":"2.0","id":999999,"error":null,"result":{"status"
+06:18:53 pool line job {"method":"job","params":{"blob":"1010cda093d9066caf0ac7ab19
+06:18:54 postDown FAIL 403
