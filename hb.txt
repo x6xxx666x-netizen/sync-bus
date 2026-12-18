@@ -33,3 +33,5 @@
 06:19:30 postDown FAIL 403
 06:19:32 postDown FAIL 403
 06:19:35 postDown FAIL 403
+06:19:38 pool line job {"method":"job","params":{"blob":"1010faa093d906be3ff8dc2dee
+06:19:39 postDown FAIL 403
