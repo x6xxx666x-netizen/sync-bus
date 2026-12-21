@@ -1,1 +1,1 @@
-00:54:28 relay start v8.21-multirepo2
+01:45:54 relay start v8.22-wallet
