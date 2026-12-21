@@ -1,1 +1,1 @@
-02:01:38 relay start v8.23-fast
+02:54:08 relay start v8.24-walletreload
